@@ -53,19 +53,19 @@ Les routes authentifiées attendent l'en-tête : `Authorization: Bearer <token>`
 ## Captures des tests
 
 ### GET /products (public)
-![GET public](screenshots/01-get-products-public.png)
+![GET public](captures/01-get-products-public.png)
 
 ### POST sans token → 401
-![POST sans token](screenshots/02-post-sans-token-401.png)
+![POST sans token](captures/02-post-sans-token-401.png)
 
 ### Login → token JWT
-![Login](screenshots/03-login-token.png)
+![Login](captures/03-login-token.png)
 
 ### POST avec token → 201
-![POST avec token](screenshots/04-post-avec-token.png)
+![POST avec token](captures/04-post-avec-token.png)
 
 ### Validation → 400
-![Validation](screenshots/05-validation-400.png)
+![Validation](captures/05-validation-400.png)
 
 ### Bonus : ?inStock=true 
-![Bonus](screenshots/06-bonus-instockTrue.png)
+![Bonus](captures/06-bonus-instockTrue.png)
